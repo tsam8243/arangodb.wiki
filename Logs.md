@@ -2,7 +2,7 @@
 
 Contents | Contents | Contents
 ---|---|---
-[Week 1](#Week 1) | [Week 5](#week5) | [Week 9](#markdown-header-week-9)
+[Week 1](#week-1) | [Week 5](#week-5) | [Week 9](#markdown-header-week-9)
 [Week 2](#markdown-header-week-2) | [Week 6](#markdown-header-week-6) | [Week 10](#markdown-header-week-10)
 [Week 3](#markdown-header-week-3) | [Week 7](#markdown-header-week-7) | [Week 11](#markdown-header-week-11)
 [Week 4](#markdown-header-week-4) | [Week 8](#markdown-header-week-8) | [Week 12](#markdown-header-week-12)
@@ -65,7 +65,7 @@ Contents | Contents | Contents
     * Point 2
 
 ---
-#### **Week5**
+#### **Week 5**
 * **What I did**
     * Point 1 
     * Point 2
