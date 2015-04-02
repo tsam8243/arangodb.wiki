@@ -35,7 +35,6 @@ Contents | Contents | Contents
 * **Obstacles I faced**
     * Could not figure out how to compile the Arango Database, as I had to install ACLOCAL and libdev-ssl.
 
-Week 1
 ---
 #### **Week 3**
 * **What I did**
